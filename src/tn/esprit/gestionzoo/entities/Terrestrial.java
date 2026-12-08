@@ -1,6 +1,6 @@
 package tn.esprit.gestionzoo.entities;
 
-public class Terrestrial extends Animal{
+public class Terrestrial extends Animal implements Omnivore<Food>{
    private int nbrLegs;
    public Terrestrial() {
    }
@@ -27,6 +27,11 @@ public class Terrestrial extends Animal{
               ", age=" + age +
               ", isMammal=" + isMammal +
               '}';
+   }
+
+   @Override
+   public void eatPlantAndMeet(Food food) {
+      System.out.println("This terrestrial animal is eating plant and meat");
    }
 }
 
